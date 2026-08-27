@@ -135,6 +135,39 @@ td p{
     padding-left: 30px;
 }
 
+/*ABOUT*/
+
+#about{
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-right: 30px;
+    padding-bottom: 40px;
+}
+
+.about-content{
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px 30px;
+    background-color: rgb(149, 238, 223);
+    border-left: 8px solid rgb(247, 177, 188);
+}
+
+.about-content p{
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 600px){
+    #about{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .about-content{
+        padding: 15px;
+    }
+}
+
 /*HEADERS*/
 
 h1{
